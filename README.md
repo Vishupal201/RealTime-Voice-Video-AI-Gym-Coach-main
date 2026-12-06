@@ -6,7 +6,7 @@ An AI-powered real-time fitness coach built with **Python, MediaPipe, OpenCV, St
 
 ## 🚀 Live Demo
 
-👉 **[AI Real-time GYM Coach · by Tushant Singh](https://realtime-voice-video-ai-gym-coach-jxtcqrvmnrpj4rctv5mappd.streamlit.app/)**
+👉 **[AI Real-time GYM Coach · by Vishu](https://realtime-voice-video-ai-gym-coach-jxtcqrvmnrpj4rctv5mappd.streamlit.app/)**
 
 > Allow webcam access in your browser to use real-time exercise tracking.
 
@@ -235,6 +235,6 @@ Live Video Output
 
 ## 👨‍💻 Author
 
-### Tushant Singh
+### Vishu Pal
 
-🔗 **GitHub:** [tushantsingh32](https://github.com/tushantsingh32)
+🔗 **GitHub:** [Vishupal201](https://github.com/Vishupal201)
